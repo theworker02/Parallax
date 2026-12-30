@@ -29,7 +29,7 @@ default-members = ["crates/parallax-cli"]
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-license = "LicenseRef-Proprietary"
+license = "MIT"
 license-file = "LICENSE"
 repository = "https://github.com/theworker02/Parallax"
 authors = ["Parallax Contributors"]
